@@ -33,3 +33,25 @@ Power Query
 DAX
 Excel / CSV
 GitHub
+
+Key Insights
+Most job openings belong to Developer roles.
+Mid-level professionals have the highest number of job postings.
+Salary increases with experience.
+Some job titles have significantly higher salary distributions.
+Skills Demonstrated
+Data Cleaning
+Data Transformation
+Data Visualization
+Dashboard Design
+Business Intelligence
+Data Analytics
+Future Improvements
+KPI Cards
+Create Dynamic Filters
+Add Forecasting
+Connect Live Database
+
+Author
+Piyush Madaan
+Business Analyst | Power BI | SQL | Excel | Python
